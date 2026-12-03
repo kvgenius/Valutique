@@ -4,7 +4,7 @@
 
 Photo-driven collection manager with AI appraisal. Drop photos of an item into a collection and Valutique identifies it, writes a description, fills in that collection's custom fields, grades condition from the images, and appraises it against comparable listings — saving a reference link for every comp it used. Built for farm toys first, but the data model is collection-agnostic: define any collection, give it any custom fields, and the same pipeline applies.
 
-This repo follows the shared conventions in [gerp93/KVG_Standards](https://github.com/gerp93/KVG_Standards) (theming, release/CI, update-check, licensing, DB location) — see that repo for the rules this one is expected to keep up with.
+This repo follows the shared conventions in [kvgenius/KVG_Standards](https://github.com/kvgenius/KVG_Standards) (theming, release/CI, update-check, licensing, DB location) — see that repo for the rules this one is expected to keep up with.
 
 ## How it works
 
@@ -65,7 +65,7 @@ npm run package
 
 ## Releases
 
-Every push to `main` triggers [Auto Release](.github/workflows/auto-release.yml), which bumps a semantic version tag and calls [KVG_Standards' `release-electron.yml`](https://github.com/gerp93/KVG_Standards/blob/main/.github/workflows/release-electron.yml) to package Valutique for Windows, macOS, and Linux via `electron-builder` and publish the installers to a new [GitHub Release](../../releases). [Cut Release](.github/workflows/cut-release.yml) is also available for a manually chosen version instead of the auto-bump. Since `auto-release.yml` bumps on every push regardless of content, a release with no real code change (e.g. picking up an updated KVG_Standards workflow) should go through a dated entry in [`VERSION_BUMP.md`](VERSION_BUMP.md) instead of an empty commit.
+Every push to `main` triggers [Auto Release](.github/workflows/auto-release.yml), which bumps a semantic version tag and calls [KVG_Standards' `release-electron.yml`](https://github.com/kvgenius/KVG_Standards/blob/main/.github/workflows/release-electron.yml) to package Valutique for Windows, macOS, and Linux via `electron-builder` and publish the installers to a new [GitHub Release](../../releases). [Cut Release](.github/workflows/cut-release.yml) is also available for a manually chosen version instead of the auto-bump. Since `auto-release.yml` bumps on every push regardless of content, a release with no real code change (e.g. picking up an updated KVG_Standards workflow) should go through a dated entry in [`VERSION_BUMP.md`](VERSION_BUMP.md) instead of an empty commit.
 
 To download a build, go to the [Releases page](../../releases) and grab the installer for your platform from the latest release's assets:
 
